@@ -119,7 +119,7 @@ function Cake() {
       {/* Image Section */}
       <div className="relative overflow-hidden">
         <img
-          src="https://images.unsplash.com/photo-1603532648955-039310d9ed75"
+          src="/cup cake.jpg"
           alt="Chocolate Cake"
           className="w-full h-80 object-cover transition duration-500 group-hover:scale-110"
         />
