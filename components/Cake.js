@@ -21,7 +21,7 @@ function Cake() {
       {/* Image Section */}
       <div className="relative overflow-hidden">
         <img
-          src="https://images.unsplash.com/photo-1603532648955-039310d9ed75"
+          src="/white.jpg"
           alt="Chocolate Cake"
           className="w-full h-80 object-cover transition duration-500 group-hover:scale-110"
         />
@@ -40,7 +40,7 @@ function Cake() {
         </p>
 
         <h3 className="text-2xl font-serif mt-2">
-          Chocolate Ganache Dream
+          White Chocolate Cake
         </h3>
 
         {/* Rating */}
@@ -51,7 +51,7 @@ function Cake() {
 
         {/* Price + Button */}
         <div className="flex items-center justify-between mt-6">
-          <p className="text-2xl font-semibold text-orange-500">$45</p>
+          <p className="text-2xl font-semibold text-orange-500">₹800</p>
 
           <button className="border border-orange-400 text-orange-500 px-5 py-2 rounded-full hover:bg-orange-400 hover:text-white transition duration-300">
             Add to Cart
@@ -70,7 +70,7 @@ function Cake() {
       {/* Image Section */}
       <div className="relative overflow-hidden">
         <img
-          src="https://images.unsplash.com/photo-1603532648955-039310d9ed75"
+          src="/brownie.jpg"
           alt="Chocolate Cake"
           className="w-full h-80 object-cover transition duration-500 group-hover:scale-110"
         />
@@ -89,7 +89,7 @@ function Cake() {
         </p>
 
         <h3 className="text-2xl font-serif mt-2">
-          Chocolate Ganache Dream
+          Brownie Bliss Cake
         </h3>
 
         {/* Rating */}
@@ -100,7 +100,7 @@ function Cake() {
 
         {/* Price + Button */}
         <div className="flex items-center justify-between mt-6">
-          <p className="text-2xl font-semibold text-orange-500">$45</p>
+          <p className="text-2xl font-semibold text-orange-500">₹80</p>
 
           <button className="border border-orange-400 text-orange-500 px-5 py-2 rounded-full hover:bg-orange-400 hover:text-white transition duration-300">
             Add to Cart
@@ -149,7 +149,7 @@ function Cake() {
 
         {/* Price + Button */}
         <div className="flex items-center justify-between mt-6">
-          <p className="text-2xl font-semibold text-orange-500">$45</p>
+          <p className="text-2xl font-semibold text-orange-500">₹100</p>
 
           <button className="border border-orange-400 text-orange-500 px-5 py-2 rounded-full hover:bg-orange-400 hover:text-white transition duration-300">
             Add to Cart
