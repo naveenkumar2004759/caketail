@@ -3,6 +3,7 @@ import { Heart, Award, Clock, Users } from "lucide-react";
 const ABOUT_IMAGE =
   "https://mgx-backend-cdn.metadl.com/generate/images/351111/2026-02-15/a697cb7f-4c03-4aa2-9743-f2fa717d8f20.png";
 
+
 const stats = [
   { icon: <Clock className="w-5 h-5" />, value: "15+", label: "Years of Baking" },
   { icon: <Heart className="w-5 h-5" />, value: "50K+", label: "Happy Customers" },
@@ -43,6 +44,7 @@ export default function AboutSection() {
           </div>
 
           {/* Content */}
+          
           <div>
             <p
               className="text-[#D4845A] text-sm tracking-widest uppercase mb-3"
