@@ -142,7 +142,7 @@ function Cake() {
         </h3>
 
         {/* Rating */}
-        <div className="flex items-center gap-1 mt-2 text-orange-400">
+        <div className="flex  items-center gap-1 mt-2 text-orange-400">
           ★★★★★
           <span className="text-gray-500 text-sm ml-1">(5)</span>
         </div>
