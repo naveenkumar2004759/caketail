@@ -24,7 +24,7 @@ function Header() {
           <a href="#" className="hover:text-pink-600 hover:scale-160 transition">Menu</a>
           <a href="#" className="hover:text-pink-600 hover:scale-160 transition">About</a>
           <a href="#" className="hover:text-pink-600 hover:scale-160 transition">Testimonials</a>
-          <a href="#" className="hover:text-pink-600 transition">Contact</a>
+          <a href="#" className="hover:text-pink-600 hover:scale-160 transition">Contact</a>
         </nav>
 
         {/* Button */}
