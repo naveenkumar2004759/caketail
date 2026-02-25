@@ -5,11 +5,12 @@ import Cake from '@/components/Cake'
 import Story from '@/components/Story'
 import Menu from '@/components/Menu'
 import { Feather } from 'lucide-react'
+import Footer from '@/components/Footer'
 function index() {
   return (
     <>
     <Header/>
-    
+    <section id="home" />
       <div className={styles.hero}>
         <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet"/>
         
@@ -26,7 +27,7 @@ function index() {
      <Cake/>
        <Menu/>
        <Story/>
-      
+      <Footer/>
    
     </>
   )
