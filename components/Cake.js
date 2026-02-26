@@ -291,7 +291,7 @@ function Cake() {
           Cakes
         </p>
 
-        <h3 className="text-2xl font-serif mt-2">
+        <h3 className="text-2xl font-serif mt-2 text-red-900">
           Chocolate Ganache Dream
         </h3>
 
