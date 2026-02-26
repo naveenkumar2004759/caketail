@@ -193,7 +193,7 @@ function Cake() {
           Cakes
         </p>
 
-        <h3 className="text-2xl font-serif mt-2 text-red-400">
+        <h3 className="text-2xl font-serif mt-2 text-red-900">
           White Chocolate Cake
         </h3>
 
@@ -242,7 +242,7 @@ function Cake() {
           Cakes
         </p>
 
-        <h3 className="text-2xl font-serif mt-2">
+        <h3 className="text-2xl font-serif mt-2 text-red-900">
           Brownie Bliss Cake
         </h3>
 
