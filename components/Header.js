@@ -22,9 +22,9 @@ function Header() {
         <nav className="hidden md:flex items-center gap-7 text-gray-700 font-medium">
           <a href="#" className="hover:text-yellow-600 hover:scale-160 transition">Home</a>
           <a href="#" className="hover:text-yellow-600 hover:scale-160 transition">Menu</a>
-          <a href="#" className="hover:text-Yellow-600 hover:scale-160 transition">About</a>
-          <a href="#" className="hover:text-Yellow-600 hover:scale-160 transition">Testimonials</a>
-          <a href="#" className="hover:text-Yellow-600 hover:scale-160 transition">Contact</a>
+          <a href="#" className="hover:text-yellow-600 hover:scale-160 transition">About</a>
+          <a href="#" className="hover:text-yellow-600 hover:scale-160 transition">Testimonials</a>
+          <a href="#" className="hover:text-yellow-600 hover:scale-160 transition">Contact</a>
         </nav>
 
         {/* Button */}
