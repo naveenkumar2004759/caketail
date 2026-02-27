@@ -18,6 +18,30 @@ const menuLinks = [
   "Cookies",
 ];
 
+const handleNewsletter = async (e) => {
+  e.preventDefault();
+
+  try {
+    const res = await fetch("/api/subscribe", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({ email }),
+    });
+
+    const data = await res.json();
+
+    if (res.ok) {
+      alert("Subscribed successfully 🎉");
+      setEmail("");
+    } else {
+      alert(data.message);
+    }
+  } catch (error) {
+    alert("Something went wrong");
+  }
+};
 export default function Footer() {
   const [email, setEmail] = useState("");
 
@@ -145,5 +169,8 @@ export default function Footer() {
         </div>
       </div>
     </footer>
-  );
+
+
+
+);
 }
