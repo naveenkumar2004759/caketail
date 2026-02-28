@@ -6,6 +6,7 @@ import Story from '@/components/Story'
 import Menu from '@/components/Menu'
 import { Feather } from 'lucide-react'
 import Footer from '@/components/Footer'
+import Cont from '@/components/Cont'
 function index() {
   return (
     <>
@@ -27,6 +28,7 @@ function index() {
      <Cake/>
        <Menu/>
        <Story/>
+       <Cont />
       <Footer/>
    
     </>
