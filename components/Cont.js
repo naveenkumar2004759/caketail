@@ -45,7 +45,7 @@ export default function Contact() {
         {/* Form */}
         <div className="bg-white rounded-2xl p-8 shadow-sm">
           <h3 className="text-2xl font-semibold text-red-900 mb-6">Send Us a Message</h3>
-
+<h3>Your NAme</h3>
           <form onSubmit={handleSubmit} className="space-y-4">
             <input
               type="text"
