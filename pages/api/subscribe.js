@@ -15,11 +15,23 @@ export default async function handler(req, res) {
     const client = await clientPromise;
     const db = client.db("Sweet_Delights"); // DB name
     const collection = db.collection("subscribers");
+    const collection2 = db.collection("contacts");
 
     await collection.insertOne({
       email,
       createdAt: new Date(),
     });
+
+    
+    const result = await collection2.insertOne({
+      name,
+      email,
+      mobile,
+      message,
+      createdAt: new Date(),
+    });
+
+    
 
     return res.status(200).json({ message: "Subscribed successfully" });
   } catch (error) {

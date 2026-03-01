@@ -7,7 +7,7 @@ export default async function handler(req, res) {
 
   try {
     const client = await clientPromise;
-    const db = client.db("caketail"); // 👉 your database name
+    const db = client.db("Sweet_Delights"); // 👉 your database name
     const collection = db.collection("contacts");
 
     const { name, email, mobile, message } = req.body;
