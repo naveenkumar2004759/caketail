@@ -71,6 +71,9 @@ export default function Contact() {
 
   return (
     <section id="contact" className="py-20 bg-[#F9F5F0]">
+      <h2 className="text-center text-5xl font-bold text-[#3D2B1F] mb-12" 
+        style={{ fontFamily: "'Playfair Display', serif" }}
+      >Contact Us</h2>
       <div className="max-w-7xl mx-auto px-4 grid lg:grid-cols-2 gap-12">
         
         {/* Form */}
