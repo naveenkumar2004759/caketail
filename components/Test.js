@@ -7,6 +7,12 @@ const testimonials = [
     rating: 5,
     occasion: "Wedding Cake",
   },
+   {
+    name: "Sarah M.",
+    text: "The wedding cake was absolutely stunning! Every guest loved it.",
+    rating: 5,
+    occasion: "Wedding Cake",
+  },
   {
     name: "James L.",
     text: "Best birthday cakes ever. My kids love them!",
@@ -52,6 +58,7 @@ function TestimonialCard({ t }) {
 export default function Testimonials() {
   return (
     <section id="testimonials" className="py-20 bg-white">
+      
       <div className="max-w-7xl mx-auto px-4 text-center mb-14">
         <h2 className="text-4xl font-bold text-[#3D2B1F] mb-3">
           What People Say
