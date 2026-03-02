@@ -20,7 +20,7 @@ export default async function handler(req, res) {
       name,
       email,
       mobile,
-      message, 
+      message,
       createdAt: new Date(),
     });
 
