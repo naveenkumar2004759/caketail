@@ -1,36 +1,44 @@
 import React from "react";
+import { useCart } from "../context/CartContext";
 
 function Header() {
+  const { cart, getTotal, clearCart } = useCart();
+
+  const handleOrder = () => {
+    if (cart.length === 0) {
+      alert("Cart is empty!");
+      return;
+    }
+
+    alert("🎉 Order Placed Successfully!");
+    clearCart();
+  };
+
   return (
-    <header className="w-full bg-white shadow-md">
+    <header className="sticky top-0 w-full bg-white shadow-md z-50">
       <div className="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
-        
+
         {/* Logo */}
-        <div className="flex items-center text-gray-900 gap-3">
-          <span className="text-3xl"><svg xmlns="http://www.w3.org/2000/svg" width="39" height="39" fill="currentColor" class="bi bi-cake" viewBox="0 0 16 16">
-  <path d="m7.994.013-.595.79a.747.747 0 0 0 .101 1.01V4H5a2 2 0 0 0-2 2v3H2a2 2 0 0 0-2 2v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4a2 2 0 0 0-2-2h-1V6a2 2 0 0 0-2-2H8.5V1.806A.747.747 0 0 0 8.592.802zM4 6a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v.414a.9.9 0 0 1-.646-.268 1.914 1.914 0 0 0-2.708 0 .914.914 0 0 1-1.292 0 1.914 1.914 0 0 0-2.708 0A.9.9 0 0 1 4 6.414zm0 1.414c.49 0 .98-.187 1.354-.56a.914.914 0 0 1 1.292 0c.748.747 1.96.747 2.708 0a.914.914 0 0 1 1.292 0c.374.373.864.56 1.354.56V9H4zM1 11a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v.793l-.354.354a.914.914 0 0 1-1.293 0 1.914 1.914 0 0 0-2.707 0 .914.914 0 0 1-1.292 0 1.914 1.914 0 0 0-2.708 0 .914.914 0 0 1-1.292 0 1.914 1.914 0 0 0-2.708 0 .914.914 0 0 1-1.292 0L1 11.793zm11.646 1.854a1.915 1.915 0 0 0 2.354.279V15H1v-1.867c.737.452 1.715.36 2.354-.28a.914.914 0 0 1 1.292 0c.748.748 1.96.748 2.708 0a.914.914 0 0 1 1.292 0c.748.748 1.96.748 2.707 0a.914.914 0 0 1 1.293 0Z"/>
-</svg></span>
-          <div>
-            <h1 className="text-xl font-bold text-amber-800 leading-none">
-              Sweet Delights
-            </h1>
-            <p className="text-xs tracking-widest text-black-900">BAKERY</p>
+        <h1 className="text-xl font-bold text-amber-800">
+          🍰 Sweet Delights
+        </h1>
+
+        {/* Cart Section */}
+        <div className="flex items-center gap-6">
+          <div className="text-right">
+            <p className="font-semibold">🛒 {cart.length} Items</p>
+            <p className="font-bold text-amber-600">
+              ₹{getTotal()}
+            </p>
           </div>
+
+          <button
+            onClick={handleOrder}
+            className="bg-amber-500 text-white px-5 py-2 rounded-full hover:bg-amber-600 transition"
+          >
+            Order Now
+          </button>
         </div>
-
-        {/* Nav Links */}
-        <nav className="hidden md:flex items-center gap-7 text-gray-700 font-medium">
-          <a href="#" className="hover:text-yellow-600 hover:scale-160 transition">Home</a>
-          <a href="#menu" className="hover:text-yellow-600 hover:scale-160 transition">Menu</a>
-          <a href="#" className="hover:text-yellow-600 hover:scale-160 transition">About</a>
-          <a href="#" className="hover:text-yellow-600 hover:scale-160 transition">Testimonials</a>
-          <a href="#" className="hover:text-yellow-600 hover:scale-160 transition">Contact</a>
-        </nav>
-
-        {/* Button */}
-        <button className="bg-amber-500 text-white px-5 py-2 rounded-full font-semibold hover:bg-white hover:text-black  hover:border-black transition duration-300 border-2 border-transparent">
-          Order Now
-        </button>
 
       </div>
     </header>
@@ -38,4 +46,3 @@ function Header() {
 }
 
 export default Header;
-
