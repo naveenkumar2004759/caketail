@@ -33,7 +33,7 @@ function Cake() {
 
       <div className="bg-amber-100 min-h-screen mt-25 py-16">
         
-  <h2 className="text-xl font-bold text-red-400 text-center tracking-wide uppercase">
+  <h2 className="text-xl mt-10 font-bold text-red-400 text-center tracking-wide uppercase">
     Our Specialties
   </h2>
 
