@@ -28,9 +28,26 @@ function Cake() {
 
   return (
     <>
-    
 
-      <div className="bg-amber-100 min-h-screen py-16">
+
+
+      <div className="bg-amber-100 min-h-screen mt-25 py-16">
+        
+  <h2 className="text-xl font-bold text-red-400  tracking-wide uppercase">
+    Our Specialties
+  </h2>
+
+  <h1 className="mt-2 text-4xl md:text-5xl font-bold text-black font-[Pacifico]">
+    Featured Creations
+  </h1>
+
+  <p className="mt-5 text-gray-500 max-w-2xl mx-auto">
+    Discover our most loved bakes — each one crafted with premium 
+    ingredients and a whole lot of heart.
+  </p>
+
+  <div className="w-20 h-1 mx-auto mt-6 bg-gradient-to-r from-red-400 to-yellow-400 rounded-full"></div>
+
         <div className="max-w-7xl mx-auto px-6">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
             {products.map((product) => (
