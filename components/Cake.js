@@ -37,7 +37,7 @@ function Cake() {
     Our Specialties
   </h2>
 
-  <h1 className="mt-2 text-4xl md:text-5xl font-bold text-black font-[Pacifico] text-center">
+  <h1 className="mt-2 text-4xl mt-10 md:text-5xl font-bold text-black font-[Pacifico] text-center">
     Featured Creations
   </h1>
 
