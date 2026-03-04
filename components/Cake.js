@@ -24,14 +24,36 @@ function Cake() {
       price: 100,
       image: "/cup cake.jpg",
     },
+     {
+      id: 4,
+      name: "Chocolate Ganache Dream",
+      price: 200,
+      image: "/cup cake.jpg",
+    },
+     {
+      id: 5,
+      name: "Chocolate Ganache Dream",
+      price: 300,
+      image: "/cup cake.jpg",
+    },
+     {
+      id: 6,
+      name: "Chocolate Ganache Dream",
+      price: 400,
+      image: "/cup cake.jpg",
+    },
+     {
+      id: 7,
+      name: "Chocolate Ganache Dream",
+      price: 500,
+      image: "/cup cake.jpg",
+    },
   ];
 
   return (
     <>
 
-
-
-      <div className="bg-amber-100 min-h-screen mt-25 py-16">
+      <div className="bg-[#ffe7c1] min-h-screen mt-25 py-16">
         
   <h2 className="text-xl mt-10 font-bold text-red-400 text-center tracking-wide uppercase">
     Our Specialties
