@@ -28,7 +28,7 @@ export default function Contact() {
   const [form, setForm] = useState({
     name: "",
     email: "",
-    phone: "",
+    mobile: "",
     message: "",
   });
 
@@ -46,21 +46,16 @@ export default function Contact() {
         headers: {
           "Content-Type": "application/json",
         },
-        body: JSON.stringify({
-          name: form.name,
-          email: form.email,
-          mobile: form.phone,
-          message: form.message,
-        }),
+        body: JSON.stringify(form),
       });
 
       const data = await res.json();
 
       if (res.ok) {
         setStatus("Message sent successfully 🎉");
-        setForm({ name: "", email: "", phone: "", message: "" });
+        setForm({ name: "", email: "", mobile: "", message: "" });
       } else {
-        setStatus(data.message || "Something went wrong");
+        setStatus(data.message);
       }
     } catch (error) {
       setStatus("Server error");
@@ -70,17 +65,18 @@ export default function Contact() {
   };
 
   return (
-    <section id="contact" className="py-20 bg-[#F9F5F0]">
+    <section className="py-20 bg-[#F9F5F0]">
       <h2 className="text-center text-5xl font-bold text-[#3D2B1F] mb-12" 
         style={{ fontFamily: "'Playfair Display', serif" }}
       >Contact Us</h2>
       <div className="max-w-7xl mx-auto px-4 grid lg:grid-cols-2 gap-12">
-        
+
         {/* Form */}
-        <div className="bg-white rounded-2xl text-black p-8 shadow-sm">
+        <div className="bg-white text-gray-700 rounded-2xl p-8 shadow-sm">
           <h3 className="text-2xl font-semibold mb-6">Send Us a Message</h3>
 
           <form onSubmit={handleSubmit} className="space-y-4">
+
             <input
               type="text"
               placeholder="Your Name"
@@ -105,11 +101,11 @@ export default function Contact() {
 
             <input
               type="text"
-              placeholder="Phone"
+              placeholder="Mobile"
               required
-              value={form.phone}
+              value={form.mobile}
               onChange={(e) =>
-                setForm({ ...form, phone: e.target.value })
+                setForm({ ...form, mobile: e.target.value })
               }
               className="w-full border p-3 rounded-lg"
             />
@@ -135,13 +131,13 @@ export default function Contact() {
           </form>
 
           {status && (
-            <p className="mt-4 text-center text-sm text-[#3D2B1F]">
+            <p className="mt-4 text-center text-sm">
               {status}
             </p>
           )}
         </div>
 
-        {/* Info */}
+        {/* Info Section */}
         <div className="space-y-6">
           {contactInfo.map((info) => (
             <div
@@ -155,7 +151,9 @@ export default function Contact() {
                 <h4 className="font-semibold text-[#3D2B1F]">
                   {info.title}
                 </h4>
-                <p className="text-sm text-[#7A6455]">{info.detail}</p>
+                <p className="text-sm text-[#7A6455]">
+                  {info.detail}
+                </p>
               </div>
             </div>
           ))}
