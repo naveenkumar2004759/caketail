@@ -15,6 +15,7 @@ function Cake() {
     {
       id: 2,
       name: "Brownie Bliss Cake",
+      
       price: 80,
       image: "/brownie.jpg",
     },
