@@ -1,8 +1,5 @@
 import { Heart, Award, Clock, Users } from "lucide-react";
 
-const ABOUT_IMAGE =
-  "https://mgx-backend-cdn.metadl.com/generate/images/351111/2026-02-15/a697cb7f-4c03-4aa2-9743-f2fa717d8f20.png";
-
 
 const stats = [
   { icon: <Clock className="w-5 h-5" />, value: "15+", label: "Years of Baking" },
@@ -21,7 +18,7 @@ export default function AboutSection() {
             <div className="absolute -inset-4 bg-[#D4845A]/10 rounded-3xl rotate-3 group-hover:rotate-1 transition-transform duration-700" />
             <div className="relative overflow-hidden rounded-2xl shadow-2xl">
               <img
-                src={ABOUT_IMAGE}
+                src="/story.png"
                 alt="Our Bakery"
                 className="w-full h-[500px] object-cover group-hover:scale-105 transition-transform duration-700"
               />
