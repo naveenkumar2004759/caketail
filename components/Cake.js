@@ -43,12 +43,7 @@ function Cake() {
       price: 400,
       image: "/cup cake.jpg",
     },
-     {
-      id: 7,
-      name: "Chocolate Ganache Dream",
-      price: 500,
-      image: "/cup cake.jpg",
-    },
+    
   ];
 
   return (
