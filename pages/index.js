@@ -26,17 +26,38 @@ function Home() {                          // ↑ capitalised
       <div className={styles.hero}>
         <p
           data-aos="fade-up"
-          data-aos-delay="100"
+          data-aos-delay="200"
         >
           Welcome To
         </p>
-        <h1>Sweet Delights</h1>
-        <h3>Baked with Love, Crafted with Passion</h3>
-        <h2>
+
+        <h1
+         data-aos="fade-up"
+         data-aos-delay="500"
+        >
+          Sweet Delights
+        </h1>
+
+
+        <h3
+        data-aos="fade-up"
+        data-aos-delay="700"
+        >
+
+        Baked with Love, Crafted with Passion
+      </h3>
+
+        <h2 
+        data-aos="fade-up"
+        data-aos-delay="900"
+        >
+
           From artisan breads to show-stopping wedding cakes, every creation
-          is handmade using the finest ingredients and time‑honoured recipes.
+          is <br/>handmade using the finest ingredients and time‑honoured recipes.
         </h2>
+        
         <img src="/backey.png" alt="backery image" width="100%" height="99%" />
+        
         <button>Explore Our Menu</button>
       </div>
       <button className={styles.order}>Order Cake Now</button>

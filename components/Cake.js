@@ -58,16 +58,7 @@ function Cake() {
   <h1 className="mt-2 text-4xl mt-10 md:text-5xl font-bold text-black font-[Pacifico] text-center">
     Featured Creations
   </h1>
-  <h1 className="text-black" data-aos="fade-up" data-aos-delay="200">
-Sweet Delights Bakery
-</h1>
-
-<p  className="text-black" data-aos="fade-up" data-aos-delay="400">
-Fresh cakes made with love
-</p>
-<p  className="text-black" data-aos="fade-up" data-aos-delay="600">
-Fresh cakes made with love
-</p>
+ 
 
   <p className="mt-5 text-gray-500 max-w-2xl mx-auto">
     Discover our most loved bakes — each one crafted with premium 
