@@ -44,10 +44,10 @@ function Header() {
           <a href="#about" className="hover:text-yellow-600 transition">
             About
           </a>
-          <a href="#testimonials" className="hover:text-yellow-600 transition">
+          <a href="#testimonials" className="hover:text-yellow-600  hover:scale-120 transition">
             Testimonials
           </a>
-          <a href="#contact" className="hover:text-yellow-600   hover:scale-120 transition">
+          <a href="#contact" className="hover:text-yellow-600 hover:scale-120 transition">
             Contact
           </a>
         </nav>
