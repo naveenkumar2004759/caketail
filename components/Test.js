@@ -7,12 +7,7 @@ const testimonials = [
     rating: 5,
     occasion: "Wedding Cake",
   },
-   {
-    name: "Sarah M.",
-    text: "The wedding cake was absolutely stunning! Every guest loved it.",
-    rating: 5,
-    occasion: "Wedding Cake",
-  },
+  
   {
     name: "James L.",
     text: "Best birthday cakes ever. My kids love them!",

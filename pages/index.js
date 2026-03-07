@@ -12,6 +12,7 @@ function index() {
   return (
     <>
     <Header/>
+    <title>Sweet Delights Bakery</title>
     <section id="home" />
       <div className={styles.hero}>
         <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet"/>
