@@ -35,10 +35,11 @@ function Header() {
 
         {/* Nav Links */}
         <nav className="hidden md:flex items-center gap-7 text-gray-700 font-medium">
+          
           <a href="#" className="hover:text-yellow-600 transition">
             Home
           </a>
-          <a href="#menu" className="hover:text-yellow-600 transition">
+          <a href="#menu" className="hover:text-yellow-600  hover:scale-120 transition">
             Menu
           </a>
           <a href="#about" className="hover:text-yellow-600  hover:scale-120 transition">
