@@ -58,9 +58,19 @@ function Home() {                          // ↑ capitalised
         
         <img src="/backey.png" alt="backery image" width="100%" height="99%" />
         
-        <button>Explore Our Menu</button>
+        <button
+         data-aos="fade-up"
+        data-aos-delay="50"
+        >
+        Explore Our Menu
+        </button>
+
       </div>
-      <button className={styles.order}>Order Cake Now</button>
+      <button className={styles.order}
+      data-aos="fade-up"
+      data-aos-delay="100"
+       >
+        Order Cake Now</button>
       <Cake />
       <Menu />
       <Story />

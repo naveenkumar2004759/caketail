@@ -51,7 +51,10 @@ function Cake() {
 
       <div className="bg-[#ffe7c1] min-h-screen mt-25 py-16">
         
-  <h2 className="text-xl mt-10 font-bold text-red-400 text-center tracking-wide uppercase">
+  <h2 className="text-xl mt-10 font-bold text-red-400 text-center tracking-wide uppercase"
+  data-aos="fade-up"
+        data-aos-delay="700"
+  >
     Our Specialties
   </h2>
 

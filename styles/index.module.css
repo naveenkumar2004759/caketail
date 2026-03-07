@@ -65,8 +65,8 @@
 
 .hero button {
   position: absolute;
-  top: 80%;
-  left: 40%;
+  top: 76%;
+  left: 32%;
   transform: translate(-50%, -50%);
   padding: 15px 30px;
   font-size: 1.2rem;
@@ -90,15 +90,15 @@
 
 .order {
   position: absolute;
-  top: 90%;
-  left: 59%;
+  top: 85%;
+  left: 50%;
   transform: translate(-50%, -50%);
   padding: 15px 30px;
   font-size: 1.2rem;
   color: #000000;
   background-color: #f4ba5d;
   border: 2px solid #b2a38a;
-  border-radius: 50px;
+  border-radius: 69px;
   cursor: pointer;
   
 }
