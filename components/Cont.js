@@ -65,6 +65,8 @@ export default function Contact() {
   };
 
   return (
+  <>
+    <section id="contact"/>
     <section className="py-20 bg-[#F9F5F0]">
       <h2 className="text-center text-5xl font-bold text-[#3D2B1F] mb-12" 
         style={{ fontFamily: "'Playfair Display', serif" }}
@@ -161,5 +163,6 @@ export default function Contact() {
 
       </div>
     </section>
+    </>
   );
 }
