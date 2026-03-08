@@ -93,6 +93,8 @@ export default function MenuCategories() {
           <h2
             className="text-4xl md:text-5xl font-bold text-[#3D2B1F] mb-4"
             style={{ fontFamily: "'Playfair Display', serif" }}
+            data-aos="zoom-in"
+            data-aos-delay="600"
           >
             Our Menu
           </h2>
@@ -100,15 +102,20 @@ export default function MenuCategories() {
           <p
             className="text-[#7A6455] max-w-2xl mx-auto text-base"
             style={{ fontFamily: "'Inter', sans-serif" }}
+            data-aos="zoom-in"
+            data-aos-delay="800"
           >
             From classic favorites to creative new flavors, explore our
             handcrafted categories of baked goodness.
           </p>
 
-          <div className="w-20 h-1 bg-[#D4845A] mx-auto mt-6 rounded-full" />
+          <div className="w-20 h-1 bg-[#D4845A] mx-auto mt-6 rounded-full" data-aos="zoom-in" data-aos-delay="800" />
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8"
+        data-aos="fade-up"
+        data-aos-delay="1000"
+        >
           {categories.map((category) => (
             <CategoryCard key={category.name} category={category} />
           ))}
