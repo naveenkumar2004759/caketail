@@ -70,14 +70,25 @@ export default function Contact() {
     <section className="py-20 bg-[#F9F5F0]">
       <h2 className="text-center text-5xl font-bold text-[#3D2B1F] mb-12" 
         style={{ fontFamily: "'Playfair Display', serif" }}
+        data-aos="zoom-in"
+        data-aos-delay="200"
       >Contact Us</h2>
       <div className="max-w-7xl mx-auto px-4 grid lg:grid-cols-2 gap-12">
 
         {/* Form */}
-        <div className="bg-white text-gray-700 rounded-2xl p-8 shadow-sm">
-          <h3 className="text-2xl font-semibold mb-6">Send Us a Message</h3>
+        <div className="bg-white text-gray-700 rounded-2xl p-8 shadow-sm"  
+         data-aos="fade-up"
+            data-aos-delay="600">
+          <h3 className="text-2xl font-semibold mb-6"
+            data-aos="zoom-in"
+            data-aos-delay="400"
+          >
+            Send Us a Message
+            </h3>
 
-          <form onSubmit={handleSubmit} className="space-y-4">
+          <form onSubmit={handleSubmit} className="space-y-4" 
+          
+          >
 
             <input
               type="text"
@@ -140,7 +151,10 @@ export default function Contact() {
         </div>
 
         {/* Info Section */}
-        <div className="space-y-6">
+        <div className="space-y-6"
+          data-aos="fade-up"
+          data-aos-delay="600"
+        >
           {contactInfo.map((info) => (
             <div
               key={info.title}

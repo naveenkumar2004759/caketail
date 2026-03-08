@@ -24,7 +24,10 @@ const testimonials = [
 
 function TestimonialCard({ t }) {
   return (
-    <div className="bg-white rounded-2xl p-8 shadow-sm hover:shadow-lg border border-[#E8B4B8]/20 relative">
+    <div className="bg-white rounded-2xl p-8 shadow-sm hover:shadow-lg border border-[#E8B4B8]/20 relative"
+    data-aos="fade-up"
+    data-aos-delay="1000"
+    >
       <Quote className="absolute top-4 right-4 w-8 h-8 text-[#E8B4B8]/30" />
 
       <div className="flex mb-4">
@@ -55,10 +58,16 @@ export default function Testimonials() {
     <section id="testimonials" className="py-20 bg-white">
       
       <div className="max-w-7xl mx-auto px-4 text-center mb-14">
-        <h2 className="text-4xl font-bold text-[#3D2B1F] mb-3">
+        <h2 className="text-4xl font-bold text-[#3D2B1F] mb-3"
+          data-aos="zoom-in"
+          data-aos-delay="500"
+        >
           What People Say
         </h2>
-        <p className="text-[#7A6455]">
+        <p className="text-[#7A6455]"
+          data-aos="zoom-in"
+          data-aos-delay="700"
+        >
           Hear from customers who love our cakes.
         </p>
       </div>

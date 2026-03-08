@@ -14,15 +14,17 @@ export default function AboutSection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
           {/* Image */}
-          <div className="relative group">
+          <div className="relative group" 
+          data-aos="fade-up"
+          data-aos-delay="400"
+          >
             <div className="absolute -inset-4 bg-[#D4845A]/10 rounded-3xl rotate-3 group-hover:rotate-1 transition-transform duration-700" />
             <div className="relative overflow-hidden rounded-2xl shadow-2xl">
               <img
                 src="/story.png"
                 alt="Our Bakery"
                 className="w-full h-[500px] object-cover group-hover:scale-105 transition-transform duration-700"
-                data-aos="fade-up"
-                data-aos-delay="500"
+               
               />
               {/* Floating badge */}
               <div className="absolute bottom-6 left-6 bg-white/95 backdrop-blur-sm rounded-2xl p-4 shadow-lg">
@@ -98,7 +100,7 @@ export default function AboutSection() {
             {/* Stats */}
             <div className="grid grid-cols-2 gap-6"
             data-aos="fade-up"
-            data-aos-delay="1200"
+            data-aos-delay="100"
             >
               {stats.map((stat) => (
                 <div
