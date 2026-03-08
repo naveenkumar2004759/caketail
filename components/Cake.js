@@ -27,21 +27,21 @@ function Cake() {
     },
      {
       id: 4,
-      name: "Chocolate Ganache Dream",
+      name: "Birthday Delight Cake",
       price: 200,
-      image: "/cup cake.jpg",
+      image: "/birthday.png",
     },
      {
       id: 5,
-      name: "Chocolate Ganache Dream",
+      name: "Wedding Elegance Cake",
       price: 300,
-      image: "/cup cake.jpg",
+      image: "/wedding.jpg",
     },
      {
       id: 6,
       name: "Chocolate Ganache Dream",
       price: 400,
-      image: "/cup cake.jpg",
+      image: "/pandry.jpg",
     },
     
   ];
