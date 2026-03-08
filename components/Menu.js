@@ -41,6 +41,7 @@ const categories = [
 
 function CategoryCard({ category }) {
   return (
+    <>
     <div className="group relative bg-white rounded-2xl p-8 text-center shadow-sm hover:shadow-xl transition-all duration-500 hover:-translate-y-2 border border-[#E8B4B8]/20 overflow-hidden">
       <div className="absolute -top-10 -right-10 w-32 h-32 bg-[#D4845A]/5 rounded-full group-hover:scale-150 transition-transform duration-700" />
 
@@ -71,6 +72,7 @@ function CategoryCard({ category }) {
         </span>
       </div>
     </div>
+    </>
   );
 }
 
@@ -82,6 +84,8 @@ export default function MenuCategories() {
           <p
             className="text-[#D4845A] text-sm tracking-widest uppercase mb-3"
             style={{ fontFamily: "'Inter', sans-serif" }}
+            data-aos="zoom-in"
+            data-aos-delay="400"
           >
             What We Offer
           </p>
