@@ -1,9 +1,9 @@
-import React from "react";
+import React, { useState } from "react";
 import { useCart } from "../context/CartContext";
-import Header from "./Header";
 
 function Cake() {
   const { addToCart } = useCart();
+  const [message, setMessage] = useState("");
 
   const products = [
     {
@@ -15,7 +15,6 @@ function Cake() {
     {
       id: 2,
       name: "Brownie Bliss Cake",
-      
       price: 80,
       image: "/brownie.jpg",
     },
@@ -25,62 +24,78 @@ function Cake() {
       price: 100,
       image: "/cup cake.jpg",
     },
-     {
+    {
       id: 4,
       name: "Birthday Delight Cake",
       price: 200,
       image: "/birthday.png",
     },
-     {
+    {
       id: 5,
       name: "Wedding Elegance Cake",
       price: 300,
       image: "/wedding.jpg",
     },
-     {
+    {
       id: 6,
       name: "Chocolate Ganache Dream",
       price: 400,
       image: "/pandry.jpg",
     },
-    
   ];
+
+  const handleAdd = (product) => {
+    addToCart(product);
+    setMessage(`${product.name} added to cart ✅`);
+
+    setTimeout(() => {
+      setMessage("");
+    }, 3000);
+  };
 
   return (
     <>
+      {/* Notification Message */}
+      {message && (
+        <div className="fixed top-20 left-1/2 transform -translate-x-1/2 bg-red-500 text-white px-6 py-3 rounded-lg shadow-lg z-50">
+          {message}
+        </div>
+      )}
 
       <div className="bg-[#ffe7c1] min-h-screen mt-25 py-16">
-        
-  <h2 className="text-xl mt-10 font-bold text-red-400 text-center tracking-wide uppercase"
-  data-aos="zoom-in"
-  data-aos-delay="200"
-  >
-    Our Specialties
-  </h2>
 
-  <h1 className=" text-4xl mt-5 md:text-5xl font-bold text-black font-[Pacifico] text-center"
-  data-aos="zoom-in"
-  data-aos-delay="400"
-  >
-    Featured Creations
-  </h1>
- 
+        <h2
+          className="text-xl mt-10 font-bold text-red-400 text-center tracking-wide uppercase"
+          data-aos="zoom-in"
+          data-aos-delay="200"
+        >
+          Our Specialties
+        </h2>
 
-  <p className="mt-5 text-gray-500 max-w-2xl mx-auto"
-  data-aos="zoom-in"
-  data-aos-delay="600"
-  >
-    Discover our most loved bakes — each one crafted with premium 
-    ingredients and a whole lot of heart.
-  </p>
+        <h1
+          className="text-4xl mt-5 md:text-5xl font-bold text-black font-[Pacifico] text-center"
+          data-aos="zoom-in"
+          data-aos-delay="400"
+        >
+          Featured Creations
+        </h1>
 
-  <div className="w-20 h-1 mx-auto mt-6 mb-16 bg-gradient-to-r from-red-400 to-yellow-400 rounded-full"data-aos="zoom-in"
-  data-aos-delay="400"></div>
+        <p
+          className="mt-5 text-gray-500 max-w-2xl mx-auto text-center"
+          data-aos="zoom-in"
+          data-aos-delay="600"
+        >
+          Discover our most loved bakes — each one crafted with premium
+          ingredients and a whole lot of heart.
+        </p>
+
+        <div className="w-20 h-1 mx-auto mt-6 mb-16 bg-gradient-to-r from-red-400 to-yellow-400 rounded-full"></div>
 
         <div className="max-w-7xl mx-auto px-6">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10"
-          data-aos="fade-up"
-          data-aos-delay="800"
+          <div
+            className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10"
+            data-aos="fade-up"
+            data-aos-delay="800"
           >
             {products.map((product) => (
               <div
@@ -104,11 +119,12 @@ function Cake() {
                     </p>
 
                     <button
-                      onClick={() => addToCart(product)}
+                      onClick={() => handleAdd(product)}
                       className="bg-orange-400 text-white px-4 py-2 rounded-full hover:bg-orange-500 transition"
                     >
                       Add to Cart
                     </button>
+
                   </div>
                 </div>
               </div>

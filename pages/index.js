@@ -62,7 +62,9 @@ function Home() {                          // ↑ capitalised
          data-aos="fade-up"
         data-aos-delay="50"
         >
+        <a href="#menu" >
         Explore Our Menu
+        </a>
         </button>
 
       </div>
@@ -70,7 +72,9 @@ function Home() {                          // ↑ capitalised
       data-aos="fade-up"
       data-aos-delay="100"
        >
-        Order Cake Now</button>
+        <a href="#cake">
+        Order Cake Now</a>
+      </button>
       <Cake />
       <Menu />
       <Story />

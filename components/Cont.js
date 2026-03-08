@@ -52,7 +52,7 @@ export default function Contact() {
       const data = await res.json();
 
       if (res.ok) {
-        setStatus("Message sent successfully 🎉");
+        setStatus(<p className="text-white bg-green-500 p-3 rounded-lg">Message sent successfully 🎉</p>);
         setForm({ name: "", email: "", mobile: "", message: "" });
       } else {
         setStatus(data.message);
@@ -66,6 +66,7 @@ export default function Contact() {
 
   return (
   <>
+  
     <section id="contact"/>
     <section className="py-20 bg-[#F9F5F0]">
       <h2 className="text-center text-5xl font-bold text-[#3D2B1F] mb-12" 
