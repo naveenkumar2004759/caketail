@@ -60,7 +60,9 @@ function Cake() {
         <div className="fixed top-20 left-1/2 transform -translate-x-1/2 bg-red-500 text-white px-6 py-3 rounded-lg shadow-lg z-50">
           {message}
         </div>
-      )}
+      )}  
+
+      <section id="cake"/>
 
       <div className="bg-[#ffe7c1] min-h-screen mt-25 py-16">
 

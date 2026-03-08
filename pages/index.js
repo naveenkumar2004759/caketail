@@ -75,6 +75,7 @@ function Home() {                          // ↑ capitalised
         <a href="#cake">
         Order Cake Now</a>
       </button>
+      
       <Cake />
       <Menu />
       <Story />
