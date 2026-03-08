@@ -21,18 +21,22 @@ export default function AboutSection() {
                 src="/story.png"
                 alt="Our Bakery"
                 className="w-full h-[500px] object-cover group-hover:scale-105 transition-transform duration-700"
+                data-aos="fade-up"
+                data-aos-delay="500"
               />
               {/* Floating badge */}
               <div className="absolute bottom-6 left-6 bg-white/95 backdrop-blur-sm rounded-2xl p-4 shadow-lg">
                 <p
                   className="text-2xl font-bold text-[#D4845A]"
                   style={{ fontFamily: "'Playfair Display', serif" }}
+                  
                 >
                   Est. 2010
                 </p>
                 <p
                   className="text-xs text-[#7A6455]"
                   style={{ fontFamily: "'Inter', sans-serif" }}
+                  
                 >
                   Baking with love since day one
                 </p>
@@ -46,12 +50,16 @@ export default function AboutSection() {
             <p
               className="text-[#D4845A] text-sm tracking-widest uppercase mb-3"
               style={{ fontFamily: "'Inter', sans-serif" }}
+              data-aos="zoom-in"
+                  data-aos-delay="600"
             >
               Our Story
             </p>
             <h2
               className="text-4xl md:text-5xl font-bold text-[#3D2B1F] mb-6"
               style={{ fontFamily: "'Playfair Display', serif" }}
+              data-aos="zoom-in"
+                  data-aos-delay="800"
             >
               Where Every Bite{" "}
               <span
@@ -61,10 +69,13 @@ export default function AboutSection() {
                 Tells a Story
               </span>
             </h2>
+
             <div className="space-y-4 mb-10">
               <p
                 className="text-[#7A6455] leading-relaxed"
                 style={{ fontFamily: "'Inter', sans-serif" }}
+                data-aos="zoom-in"
+                  data-aos-delay="1000"
               >
                 Sweet Delights Bakery was born from a simple dream — to bring
                 joy to every table through the art of baking. What started as a
@@ -74,6 +85,8 @@ export default function AboutSection() {
               <p
                 className="text-[#7A6455] leading-relaxed"
                 style={{ fontFamily: "'Inter', sans-serif" }}
+                data-aos="zoom-in"
+                  data-aos-delay="1000"
               >
                 We use only the finest locally-sourced ingredients, real butter,
                 farm-fresh eggs, and premium chocolate. Every recipe has been
@@ -83,7 +96,10 @@ export default function AboutSection() {
             </div>
 
             {/* Stats */}
-            <div className="grid grid-cols-2 gap-6">
+            <div className="grid grid-cols-2 gap-6"
+            data-aos="fade-up"
+            data-aos-delay="1200"
+            >
               {stats.map((stat) => (
                 <div
                   key={stat.label}
