@@ -30,19 +30,19 @@ function Home() {
         <img
           src="/backey.png"
           alt="bakery"
-          className="w-full h-[730px] object-cover"
+          className="w-full h-[832px] object-cover"
         />
 
         {/* Gradient Overlay */}
-        <div className="absolute inset-0 mb-00 bg-gradient-to-b from-[rgba(50,48,44,0.6)] to-[rgba(0,0,0,0.3)]"></div>
+        <div className="absolute inset-0 h-[832px] bg-gradient-to-b from-[rgba(50,48,44,0.6)] to-[rgba(0,0,0,0.3)]"></div>
 
         {/* Text Content */}
-        <div className="absolute inset-0 flex flex-col items-center justify-center text-center px-6">
+        <div className="absolute inset-0 flex flex-col items-center justify-center text-center px-6 ">
 
           <p
             data-aos="fade-up"
             data-aos-delay="200"
-            className="text-[#f4ba5d] text-lg md:text-3xl tracking-widest font-serif"
+            className="text-[#f4ba5d]  text-lg md:text-3xl tracking-widest font-serif"
           >
             Welcome To
           </p>
@@ -50,7 +50,7 @@ function Home() {
           <h1
             data-aos="fade-up"
             data-aos-delay="500"
-            className="text-white text-9xl md:text-8xl font-serif mt-3"
+            className="text-white text-6xl md:text-8xl font-serif mt-3"
           >
             Sweet Delights
           </h1>
@@ -66,7 +66,7 @@ function Home() {
           <h2
             data-aos="fade-up"
             data-aos-delay="900"
-            className="text-white text-sm md:text-lg mt-6 leading-7 md:leading-8 max-w-1xl"
+            className="text-white text-sm md:text-lg mt-6 leading-7 md:leading-8 max-w-2xl"
           >
             From artisan breads to show-stopping wedding cakes, every creation
             is handmade using the finest ingredients and time-honoured recipes.

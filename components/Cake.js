@@ -91,7 +91,10 @@ function Cake() {
           ingredients and a whole lot of heart.
         </p>
 
-        <div className="w-20 h-1 mx-auto mt-6 mb-16 bg-gradient-to-r from-red-400 to-yellow-400 rounded-full"></div>
+        <div 
+        data-aos="zoom-in"
+          data-aos-delay="600"
+        className="w-20 h-1 mx-auto mt-6 mb-16 bg-gradient-to-r from-red-400 to-yellow-400 rounded-full"></div>
 
         <div className="max-w-7xl mx-auto px-6">
           <div
