@@ -30,11 +30,11 @@ function Home() {
         <img
           src="/backey.png"
           alt="bakery"
-          className="w-full h-[832px] object-cover"
+          className="w-full h-[999px] md:h-[832px] object-cover"
         />
 
         {/* Gradient Overlay */}
-        <div className="absolute inset-0 h-[832px] bg-gradient-to-b from-[rgba(50,48,44,0.6)] to-[rgba(0,0,0,0.3)]"></div>
+        <div className="absolute inset-0 h-[999px] md:h-[832px] bg-gradient-to-b from-[rgba(50,48,44,0.6)] to-[rgba(0,0,0,0.3)]"></div>
 
         {/* Text Content */}
         <div className="absolute inset-0 flex flex-col items-center justify-center text-center px-6 ">
