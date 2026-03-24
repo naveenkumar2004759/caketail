@@ -15,7 +15,9 @@ export default function App({ Component, pageProps }) {
   return (
     <>
     <CartProvider>
+      <div className="overflow-x-hidden">
       <Component {...pageProps} />
+      </div>
     </CartProvider>
           <ScrollToTop />
           </>
