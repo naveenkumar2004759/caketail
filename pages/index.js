@@ -24,25 +24,25 @@ function Home() {
       <section id="home"></section>
 
       {/* HERO SECTION */}
-      <div className="relative h-screen w-full">
+      <div className="relative w-full min-h-screen overflow-hidden">
 
         {/* Background Image */}
         <img
           src="/backey.png"
           alt="bakery"
-          className="w-full h-[999px] md:h-[832px] object-cover"
+          className="absolute inset-0 w-full h-full object-cover"
         />
 
         {/* Gradient Overlay */}
-        <div className="absolute inset-0 h-[999px] md:h-[832px] bg-gradient-to-b from-[rgba(50,48,44,0.6)] to-[rgba(0,0,0,0.3)]"></div>
+        <div className="absolute inset-0 bg-gradient-to-b from-[rgba(50,48,44,0.6)] to-[rgba(0,0,0,0.3)]"></div>
 
         {/* Text Content */}
-        <div className="absolute inset-0 flex flex-col items-center justify-center text-center px-6 ">
+        <div className="relative flex flex-col items-center justify-center text-center px-6 min-h-screen">
 
           <p
             data-aos="fade-up"
             data-aos-delay="200"
-            className="text-[#f4ba5d]  text-lg md:text-3xl tracking-widest font-serif"
+            className="text-[#f4ba5d] text-lg md:text-3xl tracking-widest font-serif"
           >
             Welcome To
           </p>
@@ -50,7 +50,7 @@ function Home() {
           <h1
             data-aos="fade-up"
             data-aos-delay="500"
-            className="text-white text-6xl md:text-8xl font-serif mt-3"
+            className="text-white text-5xl md:text-8xl font-serif mt-3"
           >
             Sweet Delights
           </h1>
@@ -78,19 +78,18 @@ function Home() {
             className="mt-10 px-8 py-3 mb-4 text-lg border-2 border-white text-white rounded-full hover:bg-[#fac97b] hover:text-black transition duration-700"
           >
             <a href="#menu">Explore Our Menu</a>
-            </button>
-
-            <button
-          data-aos="fade-up"
-          data-aos-delay="100"
-          className="px-8 py-3 text-lg bg-[#f4ba5d] border border-[#b2a38a] rounded-full hover:bg-transparent hover:text-white hover:border-white transition duration-700"
-        >
-          <a href="#cake">Order Cake Now</a>
-
           </button>
+
+          <button
+            data-aos="fade-up"
+            data-aos-delay="1200"
+            className="px-8 py-3 text-lg bg-[#f4ba5d] border border-[#b2a38a] rounded-full hover:bg-transparent hover:text-white hover:border-white transition duration-700"
+          >
+            <a href="#cake">Order Cake Now</a>
+          </button>
+
         </div>
       </div>
-
 
       <Cake />
       <Menu />
